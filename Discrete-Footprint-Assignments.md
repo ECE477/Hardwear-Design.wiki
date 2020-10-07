@@ -4,6 +4,8 @@
 ## Resistors
 [](pornhub.com)
 
+[47Ohm - Res - 0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD47R0F100/10676809)
+
 [510Ohm - Res - 0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD5100C50/10683384)
 
 [1kOhm - Res - 0402](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1ETTP1001F25/9916906)
