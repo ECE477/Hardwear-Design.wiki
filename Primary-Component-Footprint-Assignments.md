@@ -1,9 +1,9 @@
 # Sources for Primary Components by Package and Value
 [Value - Type - Package - Num]
 
-##GPS
+## GPS
 
 ## LoRa
 [RFM95W-868S2 - RFModule:HOPERF_RFM9XW_SMD](https://www.digikey.com/en/products/detail/rf-solutions/rfm95w-868s2/5051755)
 
-[Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical - Num](https://cdn-shop.adafruit.com/datasheets/734120114_sd.pdf)
+[SMA_EDGE_UFL - Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical](https://cdn-shop.adafruit.com/datasheets/734120114_sd.pdf)
