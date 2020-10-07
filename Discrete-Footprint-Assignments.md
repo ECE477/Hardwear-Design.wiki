@@ -2,11 +2,11 @@
 [Value - Type - Package - Num]
 
 ## LED
-[LED_HEARTBEAT_R1 - ](.com)
+[LED_HEARTBEAT_R1 - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-UEC/12325448)
 
-[LED_TRANSMIT_G1 - ](.com)
+[LED_TRANSMIT_G1 - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-SGC/12325416)
 
-[LED_GPS_R - ](.com)
+[LED_GPS_R - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-UEC/12325448)
 
 ## Resistors
 
@@ -31,9 +31,3 @@
 [1uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R7BB105/5195228)
 
 [10uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R6BB106/5195224)
-
-## LEDs
-
-[GREEN - LED - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-SGC/12325416)
-
-[RED - LED - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-UEC/12325448)
