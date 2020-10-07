@@ -8,3 +8,5 @@
 [0.12uF - Caps - X7R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603KRX7R6BB124/5883742)
 
 [1uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R7BB105/5195228)
+
+[10uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R6BB106/5195224)
