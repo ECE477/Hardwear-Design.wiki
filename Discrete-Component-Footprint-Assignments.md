@@ -44,6 +44,9 @@
 [SMA_EDGE_UFL - Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical](https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/U-FL-R-SMT-1-10/2391570?s=N4IgTCBcDaIKoDoBiAZAtAJTQZQLIBU0BGACiIAYBKEAXQF8g)
 
 J1 - Connector_PinHeader_1.00mm:PinHeader1x06_P1.00mm_Vertical
+
 J2, J5 - Connector_PinHeader_1.00mm:PinHeader1x01_P1.00mm_Vertical
+
 J3 - Connector_PinHeader_1.00mm:PinHeader1x04_P1.00mm_Vertical
+
 J4 - Connector_PinHeader_1.00mm:PinHeader1x02_P1.00mm_Vertical
