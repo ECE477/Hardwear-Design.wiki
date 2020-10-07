@@ -1,1 +1,0 @@
-[Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical - Num](https://cdn-shop.adafruit.com/datasheets/734120114_sd.pdf)
