@@ -39,6 +39,8 @@
 
 [SW_Push_RADIO - PTS645 ](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
 
+[Omron_A6S - Dip Switch](https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/A6S-1101-H/2754705)
+
 ## Connectors
 
 [SMA_EDGE_UFL - Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical](https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/U-FL-R-SMT-1-10/2391570?s=N4IgTCBcDaIKoDoBiAZAtAJTQZQLIBU0BGACiIAYBKEAXQF8g)
