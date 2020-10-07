@@ -39,4 +39,6 @@
 
 [SW_Push_RADIO - PTS645 ](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
 
+## Connectors
 
+[SMA_EDGE_UFL - Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical](https://cdn-shop.adafruit.com/datasheets/734120114_sd.pdf)
