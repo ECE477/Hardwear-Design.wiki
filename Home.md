@@ -5,7 +5,8 @@
 
 ## Our favorite datasheets
 [Model - Name - IC/Breakout]
-[STM32L476JE - Main Micro - IC](https://www.st.com/resource/en/datasheet/stm32l476je.pdf)
+
+[STM32L476JE - Micro - IC](https://www.st.com/resource/en/datasheet/stm32l476je.pdf)
 
 [BNO-055 - IMU - IC](https://cdn-learn.adafruit.com/assets/assets/000/036/832/original/BST_BNO055_DS000_14.pdf)
 
