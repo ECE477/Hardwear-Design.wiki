@@ -8,6 +8,10 @@
 
 [Source](https://github.com/adafruit/Adafruit-Ultimate-GPS)
 
+Instructions:
+
+Once you have the footprints folder, go into the "Assign Footprints" page on Kicad and select Preferences->Manage Footprint Libraries. Then click "Append Library" and the "Browse Libraries" and select footprint_lib from the folder options and click "ok" and then "ok" again. Then search for the part that you are looking for in the toolbar and add it.
+
 ## LoRa
 [RFM95W-868S2 - RFModule:HOPERF_RFM9XW_SMD](https://www.digikey.com/en/products/detail/rf-solutions/rfm95w-868s2/5051755)
 
