@@ -31,3 +31,12 @@
 [1uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R7BB105/5195228)
 
 [10uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R6BB106/5195224)
+
+## Push Buttons / Switches
+[SW_Push_RST - PTS645](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
+
+[SW_Push_SESS - PTS645](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
+
+[SW_Push_RADIO - PTS645 ](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
+
+
