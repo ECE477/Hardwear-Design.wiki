@@ -1,5 +1,10 @@
-## Capacitors 
+# Sources for Discrete Components by Package and Value
 [Value - Type - Package - Num]
+
+## Resistors
+[](pornhub.com)
+
+## Capacitors 
 
 [0.0068uF - Caps - X7R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603KRX7R8BB682/5883791)
 
