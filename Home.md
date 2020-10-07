@@ -11,3 +11,5 @@
 [OEL Display Module](https://cdn.sparkfun.com/assets/1/f/4/e/5/SAS1-1U001-A_UG-2856KLBAG01.pdf)
 
 [FGPMMOPA6H - GPS](https://cdn-shop.adafruit.com/datasheets/GlobalTop-FGPMMOPA6H-Datasheet-V0A.pdf)
+
+[RFM95_96_97_98W - LoRa Radio](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
