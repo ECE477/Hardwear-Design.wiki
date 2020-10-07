@@ -3,7 +3,9 @@
 
 ## LED
 [LED_HEARTBEAT_R1 - ](.com)
+
 [LED_TRANSMIT_G1 - ](.com)
+
 [LED_GPS_R - ](.com)
 
 ## Resistors
