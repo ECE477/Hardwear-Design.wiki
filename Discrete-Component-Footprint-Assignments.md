@@ -41,4 +41,4 @@
 
 ## Connectors
 
-[SMA_EDGE_UFL - Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical](https://cdn-shop.adafruit.com/datasheets/734120114_sd.pdf)
+[SMA_EDGE_UFL - Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical](https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/U-FL-R-SMT-1-10/2391570?s=N4IgTCBcDaIKoDoBiAZAtAJTQZQLIBU0BGACiIAYBKEAXQF8g)
