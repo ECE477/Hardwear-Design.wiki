@@ -1,6 +1,11 @@
 # Sources for Discrete Components by Package and Value
 [Value - Type - Package - Num]
 
+## LED
+[LED_HEARTBEAT_R1 - ](.com)
+[LED_TRANSMIT_G1 - ](.com)
+[LED_GPS_R - ](.com)
+
 ## Resistors
 
 [47Ohm - Res - 0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD47R0F100/10676809)
