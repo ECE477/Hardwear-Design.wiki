@@ -31,3 +31,9 @@
 [1uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R7BB105/5195228)
 
 [10uF - Caps - X5R - 0603](https://www.digikey.com/en/products/detail/yageo/CC0603MRX5R6BB106/5195224)
+
+## LEDs
+
+[GREEN - LED - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-SGC/12325416)
+
+[RED - LED - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-UEC/12325448)
