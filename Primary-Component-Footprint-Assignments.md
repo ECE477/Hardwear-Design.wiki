@@ -6,6 +6,8 @@
 
 [MTK3339 - footprint_lib:FGMMOPA6H](https://github.com/ECE477/Hardwear-Design/blob/main/footprint_lib/FGPMMOPA6H.kicad_mod)
 
+[Source](https://github.com/adafruit/Adafruit-Ultimate-GPS)
+
 ## LoRa
 [RFM95W-868S2 - RFModule:HOPERF_RFM9XW_SMD](https://www.digikey.com/en/products/detail/rf-solutions/rfm95w-868s2/5051755)
 
