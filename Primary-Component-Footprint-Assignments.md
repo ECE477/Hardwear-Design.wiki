@@ -3,5 +3,6 @@
 
 ##GPS
 
-##LoRa
+## LoRa
+[RFM95W-868S2 - RFModule:HOPERF_RFM9XW_SMD](radios.net)
 
