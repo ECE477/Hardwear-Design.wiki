@@ -4,9 +4,11 @@
 ## Resistors
 [](pornhub.com)
 
+[510Ohm - Res - 0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD5100C50/10683384)
+
 [1kOhm - Res - 0402](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1ETTP1001F25/9916906)
 
-[10kOm - Res -0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD1002D25/10687052)
+[10kOm - Res - 0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD1002D25/10687052)
 
 ## Capacitors 
 
