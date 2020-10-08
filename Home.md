@@ -3,6 +3,8 @@
 ## Learn KiCad
 [Learn KiCad #2: From Schematic to PCB](https://www.youtube.com/watch?v=xGDlC37YkmA)
 
+[Learn KiCad #2: Routing](https://www.youtube.com/watch?v=_i7at-prfUU)
+
 ## Our favorite datasheets
 [Model - Name - IC/Breakout]
 
