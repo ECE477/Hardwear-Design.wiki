@@ -1,5 +1,6 @@
 # Sources for Discrete Components by Package and Value
 [Value - Type - Package - Num]
+https://www.mouser.com/ProductDetail/Diptronics/MSS6-V-T-R?qs=gTYE2QTfZfT81btvsnXi7w%3D%3D
 
 ## LED
 [LED_HEARTBEAT_R1 - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-UEC/12325448)
