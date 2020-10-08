@@ -5,6 +5,8 @@
 
 [Learn KiCad #2: Routing](https://www.youtube.com/watch?v=_i7at-prfUU)
 
+[KiCad Shortcuts](https://shortcutworld.com/KiCAD/win/KiCAD_Shortcuts)
+
 ## Our favorite datasheets
 [Model - Name - IC/Breakout]
 
