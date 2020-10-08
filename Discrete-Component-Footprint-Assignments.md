@@ -34,11 +34,12 @@
 
 ## Push Buttons / Switches
 [SW_Push_RST - PTS645](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
+
 [SW_Push_SESS - PTS645](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
 
 [SW_Push_RADIO - PTS645 ](https://www.digikey.com/en/products/detail/c&k/PTS645SL43SMTR92%2520LFS/7645250?utm_adgroup=Tactile%20Switches&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Switches_NEW&utm_term=&utm_content=Tactile%20Switches&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4HApE_mMD6yUdAO6lPcfKmBUu3819cXyiNY1k-MdcpfXazA-GCVUhoCwNwQAvD_BwE)
 
-[SWIDTH-SPDT-SMD-A - ](https://www.mouser.com/ProductDetail/Diptronics/MSS6-V-T-R?qs=gTYE2QTfZfT81btvsnXi7w%3D%3D)
+[SWIDTH-SPDT-SMD-A - ](https://www.mouser.com/ProductDetail/CK/JS102011SAQN?qs=LgMIjt8LuD%252B69bNM9a%2FozQ%3D%3D)
 
 ## Connectors
 
