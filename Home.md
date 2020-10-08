@@ -1,7 +1,5 @@
 # Welcome to the Hardwear-Design wiki!
 
-TODO REMOVE https://www.mouser.com/ProductDetail/CK/JS102011SAQN?qs=LgMIjt8LuD%252B69bNM9a%2FozQ%3D%3D
-
 ## Learn KiCad
 [Learn KiCad #2: From Schematic to PCB](https://www.youtube.com/watch?v=xGDlC37YkmA)
 
