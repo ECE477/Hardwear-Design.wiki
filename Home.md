@@ -19,3 +19,5 @@
 [FGPMMOPA6H - GPS - Breakout](https://cdn-shop.adafruit.com/datasheets/GlobalTop-FGPMMOPA6H-Datasheet-V0A.pdf)
 
 [RFM95_96_97_98W - LoRa Radio - IC](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
+
+[LT1129-3.3 - LDO Voltage Regulator - IC](http://instrumentation.obs.carnegiescience.edu/ccd/parts/LT1129.pdf)
