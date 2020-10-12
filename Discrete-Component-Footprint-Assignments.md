@@ -9,7 +9,6 @@
 [LED_GPS_R - 0603](https://www.digikey.com/en/products/detail/american-opto-plus-led/L196L-UEC/12325448)
 
 ## Resistors
-
 [47Ohm - Res - 0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD47R0F100/10676809)
 
 [510Ohm - Res - 0603](https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD5100C50/10683384)
@@ -44,7 +43,6 @@
 [SWIDTH-SPDT-SMD-A - ](https://www.mouser.com/ProductDetail/CK/JS102011SAQN?qs=LgMIjt8LuD%252B69bNM9a%2FozQ%3D%3D)
 
 ## Connectors
-
 [SMA_EDGE_UFL - Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical](https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/U-FL-R-SMT-1-10/2391570?s=N4IgTCBcDaIKoDoBiAZAtAJTQZQLIBU0BGACiIAYBKEAXQF8g)
 
 J1 - Connector_PinHeader_1.00mm:PinHeader1x06_P1.00mm_Vertical
